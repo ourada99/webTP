@@ -1,5 +1,10 @@
 package com.dauphine.blogger_box_backend.models;
 
+import jakarta.persistence.*;
+
+import java.time.LocalDateTime;
+import java.util.UUID;
+
 @Entity
 @Table(name = "post")
 public class Post {

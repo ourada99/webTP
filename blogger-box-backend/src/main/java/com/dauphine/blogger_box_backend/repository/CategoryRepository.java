@@ -1,6 +1,6 @@
 package com.dauphine.blogger_box_backend.repository;
 
-import com.dauphine.blogger.models.Category;
+import com.dauphine.blogger_box_backend.models.Category;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Service;
 
